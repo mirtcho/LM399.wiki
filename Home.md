@@ -9,6 +9,9 @@
 ![HW1](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/HW_TOP1.png)
 
 ## 3. Software data flow - top view
+
+![](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/SW1.png)
+
  – Signals are sampled differential. The number of differential channels N is calculated
     N = n*(n-1)/2
  -  The block diagram below uses only 3 input signals for simplicity.
