@@ -9,9 +9,9 @@
 
 
 ## 3. Software data flow - top view
- – signals are sampled differential. The number of differential channels N is calculated
+ – Signals are sampled differential. The number of differential channels N is calculated
     N = n*(n-1)/2
- -  for simplicity block diagram below uses only 3 input signals.
+ -  The block diagram below uses only 3 input signals for simplicity.
    N = 3*2/2 = 3
 	A = X1-X2
 	B = X1-X3
@@ -19,10 +19,10 @@
  - The first stage LPF filters the broadband noise. Cutoff frequency of 50Hz is chosen.  LPF filters has reset input to flush/ or refill the history pipeline.
 ## 4. Software features
  - pop corn noise detector – not only detect by calculate the amplitude of ach Vref channel
- - TC estmateo
+ - TC estimation
  - Long term polynomic calculation
  - Add humidity Vref model
-- power cycle behaviour
+ - power cycle behavior
  
 
 
