@@ -21,7 +21,7 @@
 	C = X2-X3
  - The first stage LPF filters the broadband noise. Cutoff frequency of 50Hz is chosen.  LPF filters has reset input to flush/ or refill the history pipeline.
 ## 4. Software features
- - pop corn noise detector – not only detect by calculate the amplitude of ach Vref channel
+ - pop corn noise detector – not only detect by calculate the amplitude of each Vref channel
  - TC estimation
  - Long term polynomic calculation
  - Add humidity Vref model
