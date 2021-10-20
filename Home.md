@@ -6,7 +6,7 @@
   - achieve much better performance compared to the classical analog approach.
 
 ## 2. Hardware top view
-
+![HW1](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/HW_TOP1.png)
 
 ## 3. Software data flow - top view
  – Signals are sampled differential. The number of differential channels N is calculated
