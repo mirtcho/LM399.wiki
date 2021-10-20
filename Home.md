@@ -1,3 +1,32 @@
 # LM399/ ADR1399 project
 
-##1. Project goal
+## 1. Project goals
+ - create model of particular Voltage reference sample - parameters like temperature coefficient, long term drift, temperature hysteresis, power up-down hysteresis are calculated based of long term data processing.
+  - detect pop-corn and 1/f noise in multichannel configuration
+  - achieve much better performance compared to the classical analog approach.
+
+## 2. Hardware top view
+
+
+## 3. Software data flow - top view
+– signals are sampled differential. The number of differential channels N is calculated
+    N = n*(n-1)/2
+-  for simplicity block diagram below uses only 3 input signals.
+   N = 3*2/2 = 3
+	A = X1-X2
+	B = X1-X3
+	C = X2-X3
+- The first stage LPF filters the broadband noise. Cutoff frequency of 50Hz is chosen.  LPF filters has reset input to flush/ or refill the history pipeline.
+## 4. Software features
+- pop corn noise detector – not only detect by calculate the amplitude of ach Vref channel
+- TC estmateo
+- Long term polynomic calculation
+- Add humidity Vref model
+- power cycle behaviour
+- 
+
+
+
+
+
+
