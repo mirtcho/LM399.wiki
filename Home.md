@@ -11,7 +11,7 @@
 ## 3. Software data flow - top view
 
 ![](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/SW1.png)
-
+ 
  – The signals are sampled differential. 
  - The assumption is that samples are statistical independent the noise power at a specific frequency is simply the addition of the noise power of the signal pair.
  - The number of differential channels N is calculated
@@ -25,7 +25,7 @@
  - The fist input signal noise is calculated with the following equation.
   X1=(1/3)*(((X1+X2)+(X1+X3)+(X1+X4))-(1/2)*((X2+X3)+(X2+X4)+(X3+X4)))
  - The general rule for noise calculation is:
-  Xi=1/(n-1)*(sumwith(Xi)-1/(n-2)*sumwithout(Xi))
+  Xi=1/(n-1)*(SumWith(Xi)-1/(n-2)*SumWithout(Xi))
  - The first stage LPF filters the broadband noise. Cutoff frequency of 50Hz is chosen.  LPF filters has reset input to flush/ or refill the history pipeline.
 ## 4. Software features
  - pop corn noise detector – not only detect by calculate the amplitude of each Vref channel
