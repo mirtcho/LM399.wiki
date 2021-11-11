@@ -33,7 +33,14 @@
  - Long term polynomic calculation
  - Add humidity Vref model
  - power cycle behavior
- 
+## 5. Pictures
+this chapter shows development steps of LM399/ADR1399 hardware
+
+- six channel LM399/ADR1399 measurement board. Zener output is filtered with 5,6Ohm+220nF/cerco X7R. All components are pre-baked at T=128C for 8 hours.
+
+
+
+
 
 
 
