@@ -16,6 +16,7 @@ Most of the time you doit need to reinvent the wheel. With this in mind I starte
 * environmentally controlled environment - check
 * old fashion scope - I have problem with this component. More on this later
 * band limited 0,1...10Hz low noise amplifier. - this component seems to be not up to the modern Vref requirements. We need something 100..1000 better f 0,1mHz...10HZ
+![Design 2000](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/LinearAN83.jpg)
 
 ### The modern world - hardware related
 1. The performance of voltage references has been increased dramatically.
