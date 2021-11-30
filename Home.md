@@ -32,9 +32,11 @@ Typical application is sensor sends differential signal with huge common mode co
 * standalone scope is not more the most preferred EE tool - Not only the theory made giant leaps but the engineering tools made huge progression in term of features reliability and easy to use.Traditional scope manufacture struggle to keep pace with the tools development. As result - MATLAB and Python becomes the preferred engineering tool. In most cases the standalone scope is used as acquisition card 
 
 ## Get the best of two worlds
-1. Take the good and well proven - cookie box and battery powered design.
-2. .....
-3. Project Keywords
+1. Take the good and well proven designs from the past - cookie box and battery powered design.
+2. Use differential measurements as much as possible. Modern Sigma delta ADC are capable to measure them.
+3. Use modern software and hardware equiupment and tools.
+4. Take care on budget - It is hobby and not sponsored project.
+5. Project Keywords
 * software driven design
 * signal processing
 * machine learning
@@ -44,7 +46,7 @@ Typical application is sensor sends differential signal with huge common mode co
 * big data science
 * Output result to be an Vref model
 * lean hardware up to the modern hardware development 
-4. Design guidance
+6. Design guidance
 * use signal differences and avoid absolute values.
 * absolute values are measured less frequently with high accuracy equipment 
 ## 2. Project goals
