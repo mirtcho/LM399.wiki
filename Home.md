@@ -2,7 +2,7 @@
 
 
 ## 1. Background
- I've started with development of DC voltage reference used for calibration. At first time it seems to be easy. There are two solutions. LTZ1000/ADR100 and LM399/ ADR1399. Circuits are well known, there are plenty of reference designs using those components. Depend on what are the priority, you choose certain design. e.g. low drift, low noise, high long term stability. The problem with all precision analog designs is that they are not production ready. You cannot simply follow certain reference design procedures and expect the same performance across all boards. **__At the end you have to measure and qualify the precision analog design.__**
+ I've started with development of DC voltage reference used for calibration. At first time it seems to be an easy, but the devils are in details. There are two solutions. LTZ1000/ADR100 and LM399/ ADR1399. Circuits are well known, there are plenty of reference designs using those components. Depending on what are the priority, you choose certain design. e.g. low drift, low noise, high long term stability. The problem with all precision analog designs is that they are not production ready. You cannot simply follow certain reference design procedures and expect the same performance across all boards. **__At the end you have to measure and qualify the precision analog design.__**
 I started looking for ways to measure and qualify high performance DC voltage references. Linear technology provides a lot of useful information. See links below with LT application notes.
 I'm interested to measure mainly two parameters
 * low frequency noise
@@ -40,9 +40,12 @@ Typical application is sensor sends differential signal with huge common mode co
   * statistical models
   * observer
   * feed forward from self learning model
+* big data science
 * Output result to be an Vref model
 * lean hardware up to the modern hardware development 
-
+4. Design guidance
+* use signal differences and avoid absolute values.
+* absolute values are measured less frequently with high accuracy equipment 
 ## 2. Project goals
  - create model of particular Voltage reference sample - parameters like temperature coefficient, long term drift, temperature hysteresis, power up-down hysteresis are calculated based of long term data processing.
   - detect pop-corn and 1/f noise in multichannel configuration
