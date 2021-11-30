@@ -2,11 +2,11 @@
 
 
 ## 1. Background
- I've started with development of DC voltage reference used for calibration. At first time it seems to be an easy, but the devils are in details. There are two solutions. LTZ1000/ADR100 and LM399/ ADR1399. Circuits are well known, there are plenty of reference designs using those components. Depending on what are the priority, you choose certain design. e.g. low drift, low noise, high long term stability. The problem with all precision analog designs is that they are not production ready. You cannot simply follow certain reference design procedures and expect the same performance across all boards. **__At the end you have to measure and qualify the precision analog design.__**
-I started looking for ways to measure and qualify high performance DC voltage references. Linear technology provides a lot of useful information. See links below with LT application notes.
+ I've started with development of DC voltage reference used for calibration. At first time it seems to be an easy task. There are two solutions. LTZ1000/ADR100 and LM399/ ADR1399. Circuits are well known, there are plenty of reference designs using those components. Depending on what are the priority, you choose certain design. e.g. low drift, low noise, high long term stability. The problem with all precision analog designs is that they are not production ready. You cannot simply follow certain reference design procedures and expect the same performance across all boards. **__At the end you have to measure and qualify the precision analog design.__** I have learned from previous project that the devils in precision analog design are in details. 
+I started looking for ways to measure and qualify the high performance DC voltage references. Linear technology provides a lot of useful information. See links below.
 I'm interested to measure mainly two parameters
 * low frequency noise
-* Vref stability
+* Vref stability - find relation between stability 
 
 ## 2. Motivation and How do I Came to This Idea.
 ###  Existing solutions.
