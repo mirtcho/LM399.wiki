@@ -1,7 +1,7 @@
 # Project progress and Pictures 
 
-## 5. Timeline
-this chapter shows development steps of LM399/ADR1399 hardware
+## 1. Timeline
+this chapter shows development steps of LM399/ADR1399 hardware - breadboard to final PCB. From simple mechanical case to complex temperature comapensated environment with independent voltage supply.
 ### 18.11.2021
 - six channel LM399/ADR1399 measurement board. Zener output is filtered with 5,6Ohm+220nF/cerco X7R. All components are pre-baked at T=128C for 8 hours.
 
