@@ -1,11 +1,7 @@
 # LM399/ ADR1399 project
 
-## 1. Project goals
- - create model of particular Voltage reference sample - parameters like temperature coefficient, long term drift, temperature hysteresis, power up-down hysteresis are calculated based of long term data processing.
-  - detect pop-corn and 1/f noise in multichannel configuration
-  - achieve much better performance compared to the classical analog approach.
 
-## 2. Background
+## 1. Background
  I've started with development of DC voltage reference used for calibration. At first time it seems to be easy. There are two solutions. LTZ1000/ADR100 and LM399/ ADR1399. Circuits are well known, there are plenty of reference designs using those components. Depend on what are the priority, you choose certain design. e.g. low drift, low noise, high long term stability. The problem with all precision analog designs is that they are not production ready. You cannot simply follow certain reference design procedures and expect the same performance across all boards. **__At the end you have to measure and qualify the precision analog design.__**
 I started looking for ways to measure and qualify high performance DC voltage references. Linear technology provides a lot of useful information. See links below with LT application notes.
 I'm interested to measure mainly two parameters
@@ -26,7 +22,7 @@ Most of the time you doit need to reinvent the wheel. With this in mind I starte
 * Initial accuracy of 0.1%..0.5 are common.
 * noise performance is improved too - 1/f corner frequency is moved at least one decade low. Sampling windows of 100sec intime domain is not enough .As result even the 0,01Hz low freq range is not low enough. 
 * modern semiconductors processes allow to produse components with tight tolerances - or at least calibrate device during the production.
-2.The modern sigma-delta converters allows to measure extreme low voltage signal from sensors.
+2. The modern sigma-delta converters allows to measure extreme low voltage signal from sensors.
 Typical application is sensor sends differential signal with huge common mode component. The signal is differentially amplified and further converted to digital.  Application like seismic analysis, torque sensors or weight scale measure differential signals in nanovolts range. 
 3. Scope has never been an precision measurement instrument - I have learned at school that scope is not designed to perform precision measurements. It was long time ago-almost 30years ago, but even the ultra modern 16 bits scope are not even close to the entry level acquisition system. 
 
@@ -46,6 +42,12 @@ Typical application is sensor sends differential signal with huge common mode co
   * feed forward from self learning model
 * Output result to be an Vref model
 * lean hardware up to the modern hardware development 
+
+## 2. Project goals
+ - create model of particular Voltage reference sample - parameters like temperature coefficient, long term drift, temperature hysteresis, power up-down hysteresis are calculated based of long term data processing.
+  - detect pop-corn and 1/f noise in multichannel configuration
+  - achieve much better performance compared to the classical analog approach.
+
 
 ## 3. Hardware top view
 ![HW1](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/HW_TOP1.png)
