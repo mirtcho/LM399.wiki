@@ -17,7 +17,6 @@ ToDo list short term
 2. Update Altium schematics
 3. Make and order PCB
 4. Mechanical tasks - a lot
-============
-Start finally with firmware /software.
+5. Start finally with firmware /software.
 I'm still far away from the main goal of this project and area where I'm confident - signal processing, control theory and software.
 
