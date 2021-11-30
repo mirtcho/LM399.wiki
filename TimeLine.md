@@ -12,3 +12,12 @@ Breadboard electrical part is ready. Initial tests are promising
 All six LM399 are close to each other. Max diference is under 22mV. ADS1256 is entering area where hi is designed for - measuring small differential signals.
 ![6xLM399 + ADS1256+stm32H753](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/IMG_20211129_164947.jpg)
 ![IR board](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/IR_2311.jpg)
+ToDo list short term
+1. Finish mechanical part using the breadboard
+2. Update Altium schematics
+3. Make and order PCB
+4. Mechanical tasks - a lot
+============
+Start finally with firmware /software.
+I'm still far away from the main goal of this project and area where I'm confident - signal processing, control theory and software.
+
