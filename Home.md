@@ -43,10 +43,10 @@ Typical application is sensor sends differential signal with huge common mode co
 * machine learning
   * statistical models
   * observer
-  * 
+  * feed forward from self learning model
+* Output result to be an Vref model
 * lean hardware up to the modern hardware development 
 
- 
 ## 3. Hardware top view
 ![HW1](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/HW_TOP1.png)
 
