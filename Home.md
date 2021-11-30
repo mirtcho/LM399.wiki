@@ -24,10 +24,12 @@ Most of the time you doit need to reinvent the wheel. With this in mind I starte
 ### The modern world
 I have learned at school that scope is not used to perform precision measurements. It was long time ago - almost 30years, but even ultra modern 16 bits scope is not match even for the entry level acquisition system. Not to mention the limited capability of those ultra expensive scopes. In terms of flexibility they are not match to modern MATLAB or Python tools.
 
+### Modern world software
+Digital signal processing and control theory made huge progress last decays. Not only the theory made giant leap but the engineering tools made huge progression in term of features reliability and 
+
 ## Get the best of two world
 
  
-
 ## 3. Hardware top view
 ![HW1](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/HW_TOP1.png)
 
