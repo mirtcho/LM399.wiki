@@ -5,10 +5,13 @@
   - detect pop-corn and 1/f noise in multichannel configuration
   - achieve much better performance compared to the classical analog approach.
 
-## 2. Hardware top view
+## 2. Motivation and How do I Came to This Idea.
+ I've started with development of DC voltage reference used for calibration. At first tiome it seems to be easy. There are two solutions. LTZ1000/ADR100 and LM399/ ADR1399. Circuits are well known, there are plenty of reference designs with those components. Depending of what are the priority you choose certain design. e.g. low drift, low noise, high long term stability. The problem with all precision analog designs is that they are not production ready. You cannot simply follow certain reference design procedures and expect the same performance across all boards. At the end you have to measure 
+
+## 3. Hardware top view
 ![HW1](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/HW_TOP1.png)
 
-## 3. Software data flow - top view
+## 4. Software data flow - top view
 
 ![](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/SW1.png)
  
@@ -27,14 +30,14 @@
  - The general rule for noise calculation is:
   Xi=1/(n-1)*(SumWith(Xi)-1/(n-2)*SumWithout(Xi))
  - The first stage LPF filters the broadband noise. Cutoff frequency of 50Hz is chosen.  LPF filters has reset input to flush/ or refill the history pipeline.
-## 4. Software features
+## 5. Software features
  - pop corn noise detector – not only detect by calculate the amplitude of each Vref channel
  - TC estimation
  - Long term polynomic calculation
  - Add humidity Vref model
  - power cycle behavior
 
-## 5. Timeline
+## 6. Timeline
 [Time Line Hardware](https://github.com/mirtcho/LM399/wiki/TimeLine)
 
 
