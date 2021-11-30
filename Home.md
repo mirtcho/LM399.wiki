@@ -34,7 +34,8 @@
  - Add humidity Vref model
  - power cycle behavior
 
-
+## 5. Timeline
+[Time Line Hardware](https://github.com/mirtcho/LM399/wiki/TimeLine)
 
 
 
