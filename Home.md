@@ -19,15 +19,32 @@ Most of the time you doit need to reinvent the wheel. With this in mind I starte
 * battery powered - check
 * environmentally controlled environment - check
 * old fashion scope - I have problem with this component. More on this later
-* band limited 0,1...10Hz low noise amplifier. - this component seems to be no-match to modern Vref requirements. We need something 1000 bter from 0,1mHz...10HZ
+* band limited 0,1...10Hz low noise amplifier. - this component seems to be not up to the modern Vref requirements. We need something 100..1000 better f 0,1mHz...10HZ
 
-### The modern world
-I have learned at school that scope is not used to perform precision measurements. It was long time ago - almost 30years, but even ultra modern 16 bits scope is not match even for the entry level acquisition system. Not to mention the limited capability of those ultra expensive scopes. In terms of flexibility they are not match to modern MATLAB or Python tools.
+### The modern world - hardware related
+1. The performance of voltage references has been increased dramatically.
+* Initial accuracy of 0.1%..0.5 are common.
+* noise performance is improved too - 1/f corner frequency is moved at least one decade low. Sampling windows of 100sec intime domain is not enough .As result even the 0,01Hz low freq range is not low enough. 
+* modern semiconductors processes allow to produse components with tight tolerances - or at least calibrate device during the production.
+2.The modern sigma-delta converters allows to measure extreme low voltage signal from sensors.
+Typical application is sensor sends differential signal with huge common mode component. The signal is differentially amplified and further converted to digital.  Application like seismic analysis, torque sensors or weight scale measure differential signals in nanovolts range. 
+3. Scope has never been an precision measurement instrument - I have learned at school that scope is not designed to perform precision measurements. It was long time ago-almost 30years ago, but even the ultra modern 16 bits scope are not even close to the entry level acquisition system. 
 
-### Modern world software
-Digital signal processing and control theory made huge progress last decays. Not only the theory made giant leap but the engineering tools made huge progression in term of features reliability and 
+### Modern world - software & tools
+* Digital signal processing and control theory made huge progress last decays. 
+* standalone scope is not more the most preferred EE tool - Not only the theory made giant leaps but the engineering tools made huge progression in term of features reliability and easy to use.Traditional scope manufacture struggle to keep pace with the tools development. As result - MATLAB and Python becomes the preferred engineering tool. In most cases the standalone scope is used as acquisition card 
 
-## Get the best of two world
+## Get the best of two worlds
+1. Take the good and well proven - cookie box and battery powered design.
+2. .....
+3. Project Keywords
+* software driven design
+* signal processing
+* machine learning
+  * statistical models
+  * observer
+  * 
+* lean hardware up to the modern hardware development 
 
  
 ## 3. Hardware top view
