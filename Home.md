@@ -26,6 +26,7 @@ Most of the time you doit need to reinvent the wheel. With this in mind I starte
 2. The modern sigma-delta converters allows to measure extreme low voltage signal from sensors.
 Typical application is sensor sends differential signal with huge common mode component. The signal is differentially amplified and further converted to digital.  Application like seismic analysis, torque sensors or weight scale measure differential signals in nanovolts range. 
 3. Scope has never been an precision measurement instrument - I have learned at school that scope is not designed to perform precision measurements. It was long time ago-almost 30years ago, but even the ultra modern 16 bits scope are not even close to the entry level acquisition system. 
+![Design approaches](https://github.com/mirtcho/LM399/blob/main/doc/wiki_img/DesignCompare.jpg)
 
 ### Modern world - software & tools
 * Digital signal processing and control theory made huge progress last decays. 
