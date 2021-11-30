@@ -87,6 +87,6 @@ Typical application is sensor sends differential signal with huge common mode co
 
 ## 7. References
  - Linear technology application notes
-
+[AN124](https://www.analog.com/media/en/technical-documentation/application-notes/an124f.pdf)
 
 
