@@ -6,7 +6,7 @@
 I started looking for ways to measure and qualify the high performance DC voltage references. Linear technology provides a lot of useful information. See links below.
 I'm interested to measure mainly two parameters
 * low frequency noise
-* Vref stability - find relation between stability 
+* Vref stability - find relation between stability and extrernal distrubance factors.  
 
 ## 2. Motivation and How do I Came to This Idea.
 ###  Existing solutions.
