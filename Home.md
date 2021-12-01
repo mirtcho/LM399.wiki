@@ -81,9 +81,9 @@ Typical application is sensor sends differential signal with huge common mode co
 ## 5. Software features
  - pop corn noise detector – not only detect by calculate the amplitude of each Vref channel
  - TC estimation
- - Long term polynomic calculation
- - Add humidity Vref model
- - power cycle behavior
+ - Long term drift - polynomic calculation
+ - Humidity Vref model
+ - Power cycle behavior/model
 
 ## 6. Timeline
 [Time Line Hardware](https://github.com/mirtcho/LM399/wiki/TimeLine)
