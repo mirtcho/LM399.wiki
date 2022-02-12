@@ -16,6 +16,39 @@ Air stream (v = 2 m/s): t0.5 = 2.2 s
 t0.9 = 7.0 s  
 meten huidige:100Ω: 0.3 tot 1.0 mA  
 1000Ω: 0.1 tot 0.3 mA (zelf verwarming heeft te worden beschouwd)  
+  
+Heraeus M222, Pt Temperature Sensor according to DIN EN 60751  
+
+The measuring point for the nominal resistance is 8 mm from the end of the sensor body.
+Temperature Range of Tolerance ClassTemperature Range of Tolerance Class
+Tolerance Class F 0.1 (1/3 B) 0 °C to +150 °C
+Tolerance Class F 0.15 (A) -50 °C to +300 °C
+Tolerance Class F 0.3 (B) -70 °C to +500 °C
+The specified tolerance classes refer to continuous operation.
+Class F 0.3 also applies up to +550 °C for short periods.
+Temperature CoefficientTemperature Coefficient
+TCR = 3850 ppm/K
+Response TimeResponse Time
+Water (v = 0.4 m/s): t0.5 = 0.05 s
+t0.9 = 0.15 s
+Air (v = 2 m/s): t0.5 = 3 s
+t0.9 = 10 s
+Measuring CurrentMeasuring Current
+Pt100 Ω: 0.3 to 1 mA
+Pt500 Ω: 0.1 to 0.7 mA
+Pt1000 Ω: 0.1 to 0.3 mA
+(self-heating has to be considered)
+
+Long-Term Stability
+Typical drift of R(0 °C) is 0.04 % after 1000 hours at +500°C.
+Self-HeatingSelf-Heating
+0.4 K/mW at 0 °C
+Connection TechnologyConnection Technology
+Welding, Crimping, Brazing
+Lead TypeLead Type
+Pt clad Ni-wire
+Tensile Strength of LeadsTensile Strength of Leads
+≥ 9N
 ### ADS1220  
 Idac=10,50,100,250,500,1000,1500uA  
 Vref=2.048V internal  
