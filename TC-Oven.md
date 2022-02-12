@@ -65,4 +65,9 @@ Brymen 869
   - 70uA  PT1000  
   - 10uA NTC 7k  
 
-Brymen
+###6.Design decisions 
+* Sensor current  
+PT100 I=250uA - 0.3 to 1 mA  (self-heating 0.4 K/mW at 0°C)  
+PT1000 -I=100uA - 0.1 to 0.3 mA  
+NTC 5k - TBD  
+NTC 10k - TBD  
