@@ -67,7 +67,7 @@ Brymen 869
 
 ### 6.Design decisions
 * Sensor current  
-PT100  I=250uA - 0.3 to 1 mA  (self-heating 0.4 K/mW =+2,5°mC)  Rref=10,7k Uref~2,675V
-PT1000 I=100uA - 0.1 to 0.3 mA  (dT=+4°mC)  Rref=10,7k Uref~1.07V
+PT100  I=250uA - 0.3 to 1 mA  (self-heating 0.4 K/mW =+2,5°mC)  Rref=10,7k Uref=2,675V  
+PT1000 I=100uA - 0.1 to 0.3 mA  (dT=+4°mC)  Rref=10,7k Uref=1.07V  
 NTC 5k - TBD  
 NTC 10k - TBD  
